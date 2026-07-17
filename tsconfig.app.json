@@ -7,7 +7,7 @@
   },
   "include": [
     "src/**/*.ts"
-  ],
+, "src/app/core/models/project-assignment.model.ts"  ],
   "exclude": [
     "src/**/*.spec.ts"
   ]

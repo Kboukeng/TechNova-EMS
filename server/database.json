@@ -1,0 +1,741 @@
+{
+  "employees": [
+    {
+      "id": "EMP0001",
+      "firstName": "John",
+      "lastName": "Doe",
+      "gender": "Male",
+      "dateOfBirth": "1985-03-15",
+      "email": "john.doe@technova.com",
+      "phoneNumber": "+1-555-0101",
+      "address": "123 Main St, City",
+      "departmentId": "DEPT0001",
+      "position": "Software Engineer",
+      "dateHired": "2020-01-10",
+      "salary": 75000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo1.jpg"
+    },
+    {
+      "id": "EMP0002",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "gender": "Female",
+      "dateOfBirth": "1990-07-22",
+      "email": "jane.smith@technova.com",
+      "phoneNumber": "+1-555-0102",
+      "address": "456 Oak Ave, City",
+      "departmentId": "DEPT0002",
+      "position": "UI Designer",
+      "dateHired": "2021-06-01",
+      "salary": 65000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo2.jpg"
+    },
+    {
+      "id": "EMP0003",
+      "firstName": "Robert",
+      "lastName": "Johnson",
+      "gender": "Male",
+      "dateOfBirth": "1982-11-05",
+      "email": "robert.johnson@technova.com",
+      "phoneNumber": "+1-555-0103",
+      "address": "789 Pine St, City",
+      "departmentId": "DEPT0003",
+      "position": "HR Officer",
+      "dateHired": "2019-03-15",
+      "salary": 60000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo3.jpg"
+    },
+    {
+      "id": "EMP0004",
+      "firstName": "Emily",
+      "lastName": "Davis",
+      "gender": "Female",
+      "dateOfBirth": "1988-09-12",
+      "email": "emily.davis@technova.com",
+      "phoneNumber": "+1-555-0104",
+      "address": "101 Maple Dr, City",
+      "departmentId": "DEPT0004",
+      "position": "Accountant",
+      "dateHired": "2022-08-20",
+      "salary": 55000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo4.jpg"
+    },
+    {
+      "id": "EMP0005",
+      "firstName": "Michael",
+      "lastName": "Brown",
+      "gender": "Male",
+      "dateOfBirth": "1992-02-28",
+      "email": "michael.brown@technova.com",
+      "phoneNumber": "+1-555-0105",
+      "address": "202 Cedar Ln, City",
+      "departmentId": "DEPT0005",
+      "position": "Marketing Specialist",
+      "dateHired": "2020-11-01",
+      "salary": 58000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo5.jpg"
+    },
+    {
+      "id": "EMP0006",
+      "firstName": "Sarah",
+      "lastName": "Wilson",
+      "gender": "Female",
+      "dateOfBirth": "1986-06-18",
+      "email": "sarah.wilson@technova.com",
+      "phoneNumber": "+1-555-0106",
+      "address": "303 Birch Blvd, City",
+      "departmentId": "DEPT0001",
+      "position": "QA Engineer",
+      "dateHired": "2021-04-12",
+      "salary": 62000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo6.jpg"
+    },
+    {
+      "id": "EMP0007",
+      "firstName": "David",
+      "lastName": "Martinez",
+      "gender": "Male",
+      "dateOfBirth": "1984-12-03",
+      "email": "david.martinez@technova.com",
+      "phoneNumber": "+1-555-0107",
+      "address": "404 Elm St, City",
+      "departmentId": "DEPT0001",
+      "position": "Senior Developer",
+      "dateHired": "2018-07-01",
+      "salary": 90000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo7.jpg"
+    },
+    {
+      "id": "EMP0008",
+      "firstName": "Laura",
+      "lastName": "Garcia",
+      "gender": "Female",
+      "dateOfBirth": "1991-05-14",
+      "email": "laura.garcia@technova.com",
+      "phoneNumber": "+1-555-0108",
+      "address": "505 Spruce Ave, City",
+      "departmentId": "DEPT0002",
+      "position": "UX Designer",
+      "dateHired": "2020-09-15",
+      "salary": 70000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo8.jpg"
+    },
+    {
+      "id": "EMP0009",
+      "firstName": "James",
+      "lastName": "Rodriguez",
+      "gender": "Male",
+      "dateOfBirth": "1980-08-25",
+      "email": "james.rodriguez@technova.com",
+      "phoneNumber": "+1-555-0109",
+      "address": "606 Fir Dr, City",
+      "departmentId": "DEPT0001",
+      "position": "Tech Lead",
+      "dateHired": "2016-02-01",
+      "salary": 110000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo9.jpg"
+    },
+    {
+      "id": "EMP0010",
+      "firstName": "Maria",
+      "lastName": "Hernandez",
+      "gender": "Female",
+      "dateOfBirth": "1983-10-30",
+      "email": "maria.hernandez@technova.com",
+      "phoneNumber": "+1-555-0110",
+      "address": "707 Redwood Ln, City",
+      "departmentId": "DEPT0004",
+      "position": "Finance Manager",
+      "dateHired": "2017-05-20",
+      "salary": 95000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo10.jpg"
+    },
+    {
+      "id": "EMP0011",
+      "firstName": "Charles",
+      "lastName": "Lee",
+      "gender": "Male",
+      "dateOfBirth": "1987-04-07",
+      "email": "charles.lee@technova.com",
+      "phoneNumber": "+1-555-0111",
+      "address": "808 Palm St, City",
+      "departmentId": "DEPT0003",
+      "position": "HR Manager",
+      "dateHired": "2015-11-01",
+      "salary": 85000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo11.jpg"
+    },
+    {
+      "id": "EMP0012",
+      "firstName": "Patricia",
+      "lastName": "Young",
+      "gender": "Female",
+      "dateOfBirth": "1993-09-19",
+      "email": "patricia.young@technova.com",
+      "phoneNumber": "+1-555-0112",
+      "address": "909 Willow Way, City",
+      "departmentId": "DEPT0005",
+      "position": "Content Creator",
+      "dateHired": "2021-02-10",
+      "salary": 54000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo12.jpg"
+    },
+    {
+      "id": "EMP0013",
+      "firstName": "Christopher",
+      "lastName": "King",
+      "gender": "Male",
+      "dateOfBirth": "1989-01-11",
+      "email": "christopher.king@technova.com",
+      "phoneNumber": "+1-555-0113",
+      "address": "1010 Ash Court, City",
+      "departmentId": "DEPT0001",
+      "position": "QA Lead",
+      "dateHired": "2019-08-01",
+      "salary": 78000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo13.jpg"
+    },
+    {
+      "id": "EMP0014",
+      "firstName": "Amanda",
+      "lastName": "Wright",
+      "gender": "Female",
+      "dateOfBirth": "1994-07-26",
+      "email": "amanda.wright@technova.com",
+      "phoneNumber": "+1-555-0114",
+      "address": "1111 Cypress Ave, City",
+      "departmentId": "DEPT0001",
+      "position": "Software Engineer",
+      "dateHired": "2022-03-01",
+      "salary": 68000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo14.jpg"
+    },
+    {
+      "id": "EMP0015",
+      "firstName": "Thomas",
+      "lastName": "Adams",
+      "gender": "Male",
+      "dateOfBirth": "1986-02-14",
+      "email": "thomas.adams@technova.com",
+      "phoneNumber": "+1-555-0115",
+      "address": "1212 Dogwood Ln, City",
+      "departmentId": "DEPT0002",
+      "position": "Graphic Designer",
+      "dateHired": "2020-06-15",
+      "salary": 60000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo15.jpg"
+    },
+    {
+      "id": "EMP0016",
+      "firstName": "Linda",
+      "lastName": "Taylor",
+      "gender": "Female",
+      "dateOfBirth": "1987-12-08",
+      "email": "linda.taylor@technova.com",
+      "phoneNumber": "+1-555-0116",
+      "address": "1313 Magnolia St, City",
+      "departmentId": "DEPT0005",
+      "position": "Marketing Manager",
+      "dateHired": "2018-10-01",
+      "salary": 82000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo16.jpg"
+    },
+    {
+      "id": "EMP0017",
+      "firstName": "Daniel",
+      "lastName": "Moore",
+      "gender": "Male",
+      "dateOfBirth": "1995-04-25",
+      "email": "daniel.moore@technova.com",
+      "phoneNumber": "+1-555-0117",
+      "address": "1414 Hickory Ln, City",
+      "departmentId": "DEPT0004",
+      "position": "Financial Analyst",
+      "dateHired": "2023-01-15",
+      "salary": 58000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo17.jpg"
+    },
+    {
+      "id": "EMP0018",
+      "firstName": "Jessica",
+      "lastName": "Anderson",
+      "gender": "Female",
+      "dateOfBirth": "1989-06-30",
+      "email": "jessica.anderson@technova.com",
+      "phoneNumber": "+1-555-0118",
+      "address": "1515 Beechwood Ave, City",
+      "departmentId": "DEPT0003",
+      "position": "Recruiter",
+      "dateHired": "2021-09-01",
+      "salary": 57000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo18.jpg"
+    },
+    {
+      "id": "EMP0019",
+      "firstName": "Kevin",
+      "lastName": "Thomas",
+      "gender": "Male",
+      "dateOfBirth": "1983-02-17",
+      "email": "kevin.thomas@technova.com",
+      "phoneNumber": "+1-555-0119",
+      "address": "1616 Cedar Ave, City",
+      "departmentId": "DEPT0001",
+      "position": "DevOps Engineer",
+      "dateHired": "2019-12-01",
+      "salary": 88000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo19.jpg"
+    },
+    {
+      "id": "EMP0020",
+      "firstName": "Karen",
+      "lastName": "Jackson",
+      "gender": "Female",
+      "dateOfBirth": "1992-08-11",
+      "email": "karen.jackson@technova.com",
+      "phoneNumber": "+1-555-0120",
+      "address": "1717 Poplar St, City",
+      "departmentId": "DEPT0002",
+      "position": "UX Researcher",
+      "dateHired": "2022-04-20",
+      "salary": 67000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo20.jpg"
+    },
+    {
+      "id": "EMP0021",
+      "firstName": "Brian",
+      "lastName": "White",
+      "gender": "Male",
+      "dateOfBirth": "1981-09-09",
+      "email": "brian.white@technova.com",
+      "phoneNumber": "+1-555-0121",
+      "address": "1818 Sycamore Dr, City",
+      "departmentId": "DEPT0005",
+      "position": "SEO Specialist",
+      "dateHired": "2020-07-01",
+      "salary": 56000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo21.jpg"
+    },
+    {
+      "id": "EMP0022",
+      "firstName": "Nancy",
+      "lastName": "Harris",
+      "gender": "Female",
+      "dateOfBirth": "1990-03-03",
+      "email": "nancy.harris@technova.com",
+      "phoneNumber": "+1-555-0122",
+      "address": "1919 Laurel Ln, City",
+      "departmentId": "DEPT0004",
+      "position": "Payroll Specialist",
+      "dateHired": "2019-05-20",
+      "salary": 59000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo22.jpg"
+    },
+    {
+      "id": "EMP0023",
+      "firstName": "Steven",
+      "lastName": "Martin",
+      "gender": "Male",
+      "dateOfBirth": "1984-10-19",
+      "email": "steven.martin@technova.com",
+      "phoneNumber": "+1-555-0123",
+      "address": "2020 Ashland Ave, City",
+      "departmentId": "DEPT0003",
+      "position": "HR Generalist",
+      "dateHired": "2021-11-01",
+      "salary": 62000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo23.jpg"
+    },
+    {
+      "id": "EMP0024",
+      "firstName": "Rachel",
+      "lastName": "Thompson",
+      "gender": "Female",
+      "dateOfBirth": "1996-05-05",
+      "email": "rachel.thompson@technova.com",
+      "phoneNumber": "+1-555-0124",
+      "address": "2121 Birchwood St, City",
+      "departmentId": "DEPT0001",
+      "position": "Junior Developer",
+      "dateHired": "2023-06-01",
+      "salary": 50000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo24.jpg"
+    },
+    {
+      "id": "EMP0025",
+      "firstName": "Timothy",
+      "lastName": "Garcia",
+      "gender": "Male",
+      "dateOfBirth": "1988-07-14",
+      "email": "timothy.garcia@technova.com",
+      "phoneNumber": "+1-555-0125",
+      "address": "2222 Cedar Hill Rd, City",
+      "departmentId": "DEPT0002",
+      "position": "UI/UX Lead",
+      "dateHired": "2018-08-15",
+      "salary": 95000,
+      "status": "Active",
+      "profilePicture": "https://example.com/photo25.jpg"
+    }
+  ],
+  "departments": [
+    {
+      "id": "DEPT0001",
+      "name": "Software Development",
+      "description": "Develops software solutions for clients.",
+      "departmentHeadId": "EMP0009"
+    },
+    {
+      "id": "DEPT0002",
+      "name": "UI/UX Design",
+      "description": "Designs user interfaces and user experiences.",
+      "departmentHeadId": "EMP0025"
+    },
+    {
+      "id": "DEPT0003",
+      "name": "Human Resources",
+      "description": "Manages employee relations and recruitment.",
+      "departmentHeadId": "EMP0011"
+    },
+    {
+      "id": "DEPT0004",
+      "name": "Finance",
+      "description": "Handles financial operations and accounting.",
+      "departmentHeadId": "EMP0010"
+    },
+    {
+      "id": "DEPT0005",
+      "name": "Marketing",
+      "description": "Responsible for marketing and brand management.",
+      "departmentHeadId": "EMP0016"
+    }
+  ],
+  "projects": [
+    {
+      "id": "PROJ0001",
+      "name": "E-Commerce Platform",
+      "description": "Build a full-featured e-commerce platform with payment integration, product catalog, and order management.",
+      "managerId": "EMP0009",
+      "startDate": "2026-01-01",
+      "endDate": "2026-06-30",
+      "budget": 150000,
+      "priority": "High",
+      "progressPercentage": 45,
+      "status": "In Progress"
+    },
+    {
+      "id": "PROJ0002",
+      "name": "Mobile App Redesign",
+      "description": "Redesign the company's mobile app for better user engagement, including new UI components and improved navigation.",
+      "managerId": "EMP0025",
+      "startDate": "2026-02-15",
+      "endDate": "2026-08-15",
+      "budget": 80000,
+      "priority": "Medium",
+      "progressPercentage": 30,
+      "status": "In Progress"
+    },
+    {
+      "id": "PROJ0003",
+      "name": "HR Management System",
+      "description": "Develop an internal HR system for employee management, leave tracking, and performance reviews.",
+      "managerId": "EMP0011",
+      "startDate": "2025-09-01",
+      "endDate": "2026-01-31",
+      "budget": 60000,
+      "priority": "High",
+      "progressPercentage": 100,
+      "status": "Completed"
+    },
+    {
+      "id": "PROJ0004",
+      "name": "Financial Dashboard",
+      "description": "Create a dashboard for financial reporting and analytics, with real-time data visualization.",
+      "managerId": "EMP0010",
+      "startDate": "2026-03-01",
+      "endDate": "2026-09-30",
+      "budget": 90000,
+      "priority": "Medium",
+      "progressPercentage": 15,
+      "status": "Planning"
+    },
+    {
+      "id": "PROJ0005",
+      "name": "Marketing Campaign Analytics",
+      "description": "Build analytics tools for marketing campaign performance, including ROI tracking and conversion funnels.",
+      "managerId": "EMP0016",
+      "startDate": "2026-04-01",
+      "endDate": "2026-10-31",
+      "budget": 70000,
+      "priority": "Low",
+      "progressPercentage": 5,
+      "status": "Planning"
+    },
+    {
+      "id": "PROJ0006",
+      "name": "QA Automation Framework",
+      "description": "Develop an automated testing framework for all projects, supporting unit, integration, and end-to-end tests.",
+      "managerId": "EMP0013",
+      "startDate": "2025-11-01",
+      "endDate": "2026-02-28",
+      "budget": 50000,
+      "priority": "High",
+      "progressPercentage": 100,
+      "status": "Completed"
+    },
+    {
+      "id": "PROJ0007",
+      "name": "Cloud Migration",
+      "description": "Migrate on-premise infrastructure to cloud (AWS), including servers, databases, and storage.",
+      "managerId": "EMP0019",
+      "startDate": "2026-02-01",
+      "endDate": "2026-07-31",
+      "budget": 120000,
+      "priority": "High",
+      "progressPercentage": 60,
+      "status": "In Progress"
+    }
+  ],
+  "projectAssignments": [
+    {
+      "id": "PA0001",
+      "employeeId": "EMP0001",
+      "projectId": "PROJ0001",
+      "role": "Developer",
+      "assignedDate": "2026-01-01"
+    },
+    {
+      "id": "PA0002",
+      "employeeId": "EMP0007",
+      "projectId": "PROJ0001",
+      "role": "Senior Developer",
+      "assignedDate": "2026-01-01"
+    },
+    {
+      "id": "PA0003",
+      "employeeId": "EMP0014",
+      "projectId": "PROJ0001",
+      "role": "Developer",
+      "assignedDate": "2026-01-05"
+    },
+    {
+      "id": "PA0004",
+      "employeeId": "EMP0024",
+      "projectId": "PROJ0001",
+      "role": "Junior Developer",
+      "assignedDate": "2026-02-01"
+    },
+    {
+      "id": "PA0005",
+      "employeeId": "EMP0009",
+      "projectId": "PROJ0001",
+      "role": "Project Manager",
+      "assignedDate": "2026-01-01"
+    },
+    {
+      "id": "PA0006",
+      "employeeId": "EMP0002",
+      "projectId": "PROJ0002",
+      "role": "UI Designer",
+      "assignedDate": "2026-02-15"
+    },
+    {
+      "id": "PA0007",
+      "employeeId": "EMP0008",
+      "projectId": "PROJ0002",
+      "role": "UX Designer",
+      "assignedDate": "2026-02-15"
+    },
+    {
+      "id": "PA0008",
+      "employeeId": "EMP0015",
+      "projectId": "PROJ0002",
+      "role": "Graphic Designer",
+      "assignedDate": "2026-02-20"
+    },
+    {
+      "id": "PA0009",
+      "employeeId": "EMP0020",
+      "projectId": "PROJ0002",
+      "role": "UX Researcher",
+      "assignedDate": "2026-03-01"
+    },
+    {
+      "id": "PA0010",
+      "employeeId": "EMP0025",
+      "projectId": "PROJ0002",
+      "role": "Project Manager",
+      "assignedDate": "2026-02-15"
+    },
+    {
+      "id": "PA0011",
+      "employeeId": "EMP0003",
+      "projectId": "PROJ0003",
+      "role": "HR System Analyst",
+      "assignedDate": "2025-09-01"
+    },
+    {
+      "id": "PA0012",
+      "employeeId": "EMP0018",
+      "projectId": "PROJ0003",
+      "role": "Recruiter",
+      "assignedDate": "2025-09-01"
+    },
+    {
+      "id": "PA0013",
+      "employeeId": "EMP0011",
+      "projectId": "PROJ0003",
+      "role": "Project Manager",
+      "assignedDate": "2025-09-01"
+    },
+    {
+      "id": "PA0014",
+      "employeeId": "EMP0023",
+      "projectId": "PROJ0003",
+      "role": "HR Generalist",
+      "assignedDate": "2025-10-01"
+    },
+    {
+      "id": "PA0015",
+      "employeeId": "EMP0004",
+      "projectId": "PROJ0004",
+      "role": "Financial Analyst",
+      "assignedDate": "2026-03-01"
+    },
+    {
+      "id": "PA0016",
+      "employeeId": "EMP0017",
+      "projectId": "PROJ0004",
+      "role": "Data Analyst",
+      "assignedDate": "2026-03-05"
+    },
+    {
+      "id": "PA0017",
+      "employeeId": "EMP0022",
+      "projectId": "PROJ0004",
+      "role": "Payroll Specialist",
+      "assignedDate": "2026-03-10"
+    },
+    {
+      "id": "PA0018",
+      "employeeId": "EMP0010",
+      "projectId": "PROJ0004",
+      "role": "Project Manager",
+      "assignedDate": "2026-03-01"
+    },
+    {
+      "id": "PA0019",
+      "employeeId": "EMP0005",
+      "projectId": "PROJ0005",
+      "role": "Marketing Analyst",
+      "assignedDate": "2026-04-01"
+    },
+    {
+      "id": "PA0020",
+      "employeeId": "EMP0012",
+      "projectId": "PROJ0005",
+      "role": "Content Creator",
+      "assignedDate": "2026-04-01"
+    },
+    {
+      "id": "PA0021",
+      "employeeId": "EMP0021",
+      "projectId": "PROJ0005",
+      "role": "SEO Specialist",
+      "assignedDate": "2026-04-05"
+    },
+    {
+      "id": "PA0022",
+      "employeeId": "EMP0016",
+      "projectId": "PROJ0005",
+      "role": "Project Manager",
+      "assignedDate": "2026-04-01"
+    },
+    {
+      "id": "PA0023",
+      "employeeId": "EMP0006",
+      "projectId": "PROJ0006",
+      "role": "QA Engineer",
+      "assignedDate": "2025-11-01"
+    },
+    {
+      "id": "PA0024",
+      "employeeId": "EMP0013",
+      "projectId": "PROJ0006",
+      "role": "QA Lead",
+      "assignedDate": "2025-11-01"
+    },
+    {
+      "id": "PA0025",
+      "employeeId": "EMP0019",
+      "projectId": "PROJ0006",
+      "role": "DevOps Engineer",
+      "assignedDate": "2025-11-15"
+    },
+    {
+      "id": "PA0026",
+      "employeeId": "EMP0001",
+      "projectId": "PROJ0006",
+      "role": "Automation Developer",
+      "assignedDate": "2025-12-01"
+    },
+    {
+      "id": "PA0027",
+      "employeeId": "EMP0007",
+      "projectId": "PROJ0007",
+      "role": "Cloud Architect",
+      "assignedDate": "2026-02-01"
+    },
+    {
+      "id": "PA0028",
+      "employeeId": "EMP0014",
+      "projectId": "PROJ0007",
+      "role": "Software Engineer",
+      "assignedDate": "2026-02-01"
+    },
+    {
+      "id": "PA0029",
+      "employeeId": "EMP0019",
+      "projectId": "PROJ0007",
+      "role": "DevOps Lead",
+      "assignedDate": "2026-02-01"
+    },
+    {
+      "id": "PA0030",
+      "employeeId": "EMP0024",
+      "projectId": "PROJ0007",
+      "role": "Junior Developer",
+      "assignedDate": "2026-03-01"
+    },
+    {
+      "id": "PA0031",
+      "employeeId": "EMP0009",
+      "projectId": "PROJ0007",
+      "role": "Technical Advisor",
+      "assignedDate": "2026-02-15"
+    }
+  ]
+}
